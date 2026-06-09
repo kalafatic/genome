@@ -1,0 +1,13 @@
+id: significant-context-selection
+
+problem:
+  Too many files selected.
+
+solution:
+  Select semantically significant files.
+
+validatedIn:
+  - ECOS
+
+fitness:
+  0.93
